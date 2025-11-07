@@ -1,0 +1,61 @@
+:root {
+    --tamanhoMario: 150px;
+    --frames: 5;
+
+}
+
+/*x 1472 y 302*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-image: url(../img/image.png);
+    background-size: 100% 100%;
+    height: 100dvh;
+
+}
+
+.mario {
+    width: 70px;
+    height: 150px;
+    background-size: calc(1472*0.2) auto;
+    background-image: url(../img/Gemini_Generated_Image_uzflq9uzflq9uzfl.png);
+    background-size: calc(var(--tamanhoMario)*3) 100%;
+    animation: andar 900ms steps(5) infinite, mover 3.5s linear infinite;
+}
+
+@keyframes andar {
+    from {
+        background-position: 0px;
+    }
+
+    to {
+        background-position: 450px;
+    }
+
+}
+
+@keyframes mover {
+    from {
+        transform: translateX(0px);
+    }
+
+    to {
+        transform: translateX(130dvh)
+    }
+}
+
+.cont-pai {
+    display: flex;
+    align-items: center;
+    padding-top: 66dvh;
+    background-color:;
+}
+
+.container {
+    display: flex;
+    align-items: center;
+}
